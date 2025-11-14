@@ -11,11 +11,14 @@
     },
     "X": {
       "item": "deadarooni:gilded_bone"
+    },
+    "Z": {
+      "item": "minecraft:diamond"
     }
   },
   "pattern": [
     "  X",
-    " Y ",
+    "ZYZ",
     "#  "
   ],
   "result": {

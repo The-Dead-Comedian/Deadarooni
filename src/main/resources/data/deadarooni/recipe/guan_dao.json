@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+
+    "#": {
+      "item": "minecraft:gold_nugget"
+    },
+    "Y": {
+      "item": "minecraft:stick"
+    },
+    "X": {
+      "item": "deadarooni:gilded_bone"
+    }
+  },
+  "pattern": [
+    "  X",
+    " Y ",
+    "#  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "deadarooni:guan_dao"
+  },
+  "show_notification": true
+}
